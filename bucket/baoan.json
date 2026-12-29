@@ -1,0 +1,33 @@
+{
+  "version": "0.17.0",
+  "description": "Self-hosted open-source secret manager, syncs, Agent Vault & Radar CLI",
+  "homepage": "https://baoan.io",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/dev-creations/baoan.io/releases/download/v0.17.0/baoan_0.17.0_windows_amd64.zip",
+      "hash": "92403ce3d208b5c71d3f74e95e8be7c91dd689fd97079e102b83fd9a771a7fbc"
+    },
+    "arm64": {
+      "url": "https://github.com/dev-creations/baoan.io/releases/download/v0.17.0/baoan_0.17.0_windows_arm64.zip",
+      "hash": "a39561eb8b8e1e35b6d8c3901f698f3e1c61841269d452c15493bfbb58573111"
+    }
+  },
+  "bin": "baoan.exe",
+  "checkver": {
+    "github": "https://github.com/dev-creations/baoan.io"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/dev-creations/baoan.io/releases/download/v$version/baoan_$version_windows_amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/dev-creations/baoan.io/releases/download/v$version/baoan_$version_windows_arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}
